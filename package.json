@@ -9,6 +9,8 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "@types/web": "^0.0.305",
+    "typescript": "^5.9.3",
     "vite": "^7.1.7"
   }
 }
